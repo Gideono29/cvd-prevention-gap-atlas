@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use the CVD Prevention Gap Atlas, please cite it as below."
 title: "CVD Prevention Gap Atlas: where cardiovascular risk burden outpaces prevention capacity"
 type: software
-version: 1.0.0
-date-released: 2026-10-11
+version: 1.0.1
+date-released: 2026-12-26
 # Concept DOI: always resolves to the latest version
 doi: 10.5281/zenodo.23298097
 identifiers:

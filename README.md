@@ -10,7 +10,7 @@ mortality) to locate where cardiovascular risk burden outpaces prevention capaci
 Maintainer: Gideon Owusu, Michigan Technological University
 ([ORCID 0009-0000-0540-7449](https://orcid.org/0009-0000-0540-7449))
 
-**Status: v1.0.0.** The pipeline runs end to end on real PLACES 2025, RUCA 2020, SVI 2022 and HRSA
+**Status: v1.0.1.** The pipeline runs end to end on real PLACES 2025, RUCA 2020, SVI 2022 and HRSA
 HPSA data (2,957 counties, 78,815 tracts scored; Kentucky and Pennsylvania are absent from the PLACES 2025 core
 measures, see `docs/methods.md`). A static interactive map is in `site/`. CDC WONDER mortality is supported by the pipeline
 but **not included in v1** (burden is PLACES-based), see `docs/methods.md`.

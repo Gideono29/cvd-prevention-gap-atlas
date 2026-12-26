@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.1 (2026-12-26)
 - Sensitivity output now reports `top_decile_retained` and `top_decile_jaccard`. v1.0.0 labelled the Jaccard value
   "overlap" and its docs/release notes described it as the share of counties kept, which overstated the effect of
   dropping HPSA (55% of top-decile counties remain, not 38%).
