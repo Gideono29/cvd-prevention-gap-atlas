@@ -11,6 +11,9 @@ identifiers:
     value: 10.5281/zenodo.23298097
     description: Concept DOI (all versions, resolves to the latest)
   - type: doi
+    value: 10.5281/zenodo.25663256
+    description: Version DOI for v1.0.1
+  - type: doi
     value: 10.5281/zenodo.23298098
     description: Version DOI for v1.0.0
 repository-code: "https://github.com/Gideono29/cvd-prevention-gap-atlas"

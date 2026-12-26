@@ -18,8 +18,9 @@ but **not included in v1** (burden is PLACES-based), see `docs/methods.md`.
 ## Citation
 
 See `CITATION.cff`. Cite all versions with the concept DOI
-[10.5281/zenodo.23298097](https://doi.org/10.5281/zenodo.23298097), or v1.0.0 specifically with
-[10.5281/zenodo.23298098](https://doi.org/10.5281/zenodo.23298098).
+[10.5281/zenodo.23298097](https://doi.org/10.5281/zenodo.23298097), or v1.0.1 specifically with
+[10.5281/zenodo.25663256](https://doi.org/10.5281/zenodo.25663256) (v1.0.0:
+[10.5281/zenodo.23298098](https://doi.org/10.5281/zenodo.23298098)).
 
 ## Index
 
